@@ -37,5 +37,5 @@ If I remember right, it will be possible to mark tokens as active/inactive.
 At this point, the DAO is not a legal entity, which results in a few disadvantages that still have to be solved. One is contracting and the resulting liability.
 
 Some further reading on the legal status:
-[How to sue a DAO](https://www.linkedin.com/pulse/how-sue-dao-stephen-palley)
+[How to sue a DAO](https://www.linkedin.com/pulse/how-sue-dao-stephen-palley)   
 [Fixing the legal Problem](https://medium.com/@piersbxd/ethereum-fixing-the-legal-problem-of-the-dao-4cae1eea63a6#.idk1jt7r5)
