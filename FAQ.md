@@ -2,7 +2,7 @@
 
 ### 1. What is a DAO?
 That is actually a very tricky question that cannot be answered in a short way. Basically DAO stands for decentralized, autonomous organisation. It is decentralized in two ways:   
-1. The DAO isn't owned by anyone and it is not on a central server somewhere in the world. Instead it lives on the Ethereum Blockchain.
+1. The DAO isn't owned by anyone and it is not on a central server somewhere in the world. Instead it lives on the Ethereum Blockchain.   
 2. Again, the DAO isn't owned by anyone. Yet, everyone owning a stake of tokens (the DAOs own 'currency') will have a right to make proposals what its founds are used for, a right to vote on these proposals based on the stake on has, and finally a revenue stream based on the stake. 
 
 The word autonomous is quite tricky as well. Firstly, a synonym for autonomous would be self-determined. It is not perfectly stated yet what that exactly means for the DAO. But what you can say is that the DAO does not need any persons involved. The revenue stream it gets from its Service Providers (SPs, more on those later) will be provided to its stake holders by a smart contract. There is no person behind it controlling the founds.
